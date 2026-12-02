@@ -20,6 +20,11 @@
   --bg-rgb: 246, 241, 238;
   --ice-rgb: 165, 29, 37;
   --on-accent: #ffffff;
+  /* swatches of the theme colours card (theme menu) */
+  --tpc-1: #2a0d0f;
+  --tpc-2: #efe6e1;
+  --tpc-3: #f6f1ee;
+  --tpc-4: #c4232b;
 }
 [data-theme="crimson"] {
   color-scheme: light;

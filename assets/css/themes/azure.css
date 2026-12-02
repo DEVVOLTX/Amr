@@ -108,6 +108,11 @@
   --accent2: #22d3ee;
   --accent2-rgb: 34, 211, 238;
   --on-accent: #ffffff;
+  /* swatches of the theme colours card (theme menu) */
+  --tpc-1: #0b1627;
+  --tpc-2: #101f36;
+  --tpc-3: #2e9bff;
+  --tpc-4: #22d3ee;
   --page: linear-gradient(135deg, #a9cff2 0%, #86abee 50%, #6a8fe6 100%);
   --panel-glow: 0 0 0 1px rgba(120, 180, 255, 0.14), 0 24px 60px -24px rgba(8, 24, 64, 0.65);
   background: var(--page) fixed;
