@@ -66,3 +66,119 @@ html[dir=rtl] .blog-alert .blog-media::after{background:linear-gradient(270deg,t
 .blog-mascot{position:absolute;top:.2rem;inset-inline-end:.4rem;height:clamp(104px,17vw,170px);width:auto;pointer-events:none;user-select:none;filter:drop-shadow(0 0 1px rgba(var(--accent-rgb),.75)) drop-shadow(0 8px 10px rgba(0,0,0,.22));animation:mascotFloat 4.2s ease-in-out infinite}
 @keyframes mascotFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
 @media(prefers-reduced-motion:reduce){.blog-mascot{animation:none}}
+
+/* ======================================================================
+   BLOG v2 — Browser-window cards + offset "stack" layer + Bento layout
+   (appended last on purpose: overrides the older stacked-card rules above)
+   ====================================================================== */
+.blog-list{--sx:1;grid-template-columns:repeat(12,minmax(0,1fr));gap:1.8rem 2rem;align-items:stretch;padding-inline-end:.6rem;padding-block-end:.6rem}
+html[dir="rtl"] .blog-list{--sx:-1}
+
+.blog-list .blog-card{
+  grid-column:span 5;display:flex;flex-direction:column;overflow:hidden;
+  border-radius:14px;border:1px solid rgba(var(--accent-rgb),.28);
+  background:var(--card);
+  /* hard offset layer behind the window = the accent-colour "stack" */
+  box-shadow:calc(var(--sx)*8px) 8px 0 0 var(--accent);
+  translate:0 0;
+  transition:translate .28s cubic-bezier(.2,.8,.2,1),box-shadow .28s cubic-bezier(.2,.8,.2,1),border-color .25s;
+}
+.blog-list .blog-card:hover,
+.blog-list .blog-card:focus-within{
+  translate:calc(var(--sx)*-4px) -4px;
+  box-shadow:calc(var(--sx)*12px) 12px 0 0 var(--accent);
+  border-color:rgba(var(--accent-rgb),.6);
+}
+/* touch screens have no hover: press = the same lift */
+@media (hover:none){
+  .blog-list .blog-card:active{translate:calc(var(--sx)*-4px) -4px;box-shadow:calc(var(--sx)*12px) 12px 0 0 var(--accent)}
+}
+
+/* Bento: featured post is the big tile, the rest tile beside/under it */
+.blog-list .blog-card.blog-featured{grid-column:span 7}
+.blog-list:has(> .blog-card:nth-child(3)) .blog-card.blog-featured{grid-row:span 2}
+.blog-list[data-shown="1"] .blog-card{grid-column:1/-1}
+
+/* browser chrome bar */
+.blog-chrome{display:flex;align-items:center;gap:.8rem;padding:.6rem .85rem;direction:ltr;
+  background:rgba(var(--accent-rgb),.07);border-bottom:1px solid var(--border);flex:none}
+.bc-dots{display:flex;gap:.4rem;flex:none}
+.bc-dots i{display:block;width:.68rem;height:.68rem;border-radius:50%;background:#ff5f57}
+.bc-dots i:nth-child(2){background:#febc2e}
+.bc-dots i:nth-child(3){background:#28c840}
+.bc-url{display:flex;align-items:center;gap:.45rem;min-width:0;flex:1;padding:.28rem .75rem;border-radius:999px;
+  border:1px solid var(--border);background:rgba(var(--bg-rgb),.35);color:var(--dim);
+  font:500 .7rem var(--mono);letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bc-url svg{width:.8rem;height:.8rem;flex:none;color:var(--accent)}
+
+/* media + body inside the window */
+.blog-list .blog-media{flex:none}
+.blog-list .blog-media img{aspect-ratio:16/9}
+.blog-list .blog-body{flex:1;justify-content:flex-start;padding:1.3rem 1.4rem 1.5rem}
+.blog-list .blog-featured .blog-collage{aspect-ratio:16/10;min-height:0}
+.blog-list .blog-featured .blog-title{font-size:clamp(1.6rem,4.6vw,2.4rem)}
+.blog-list .blog-alert .blog-media{position:relative;flex:1 1 auto;min-height:190px}
+.blog-list .blog-alert .blog-media img{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;object-fit:cover}
+.blog-list .blog-alert .blog-body{flex:none}
+
+/* tablet + phone: single column, slightly smaller stack offset */
+@media (max-width:900px){
+  .blog-list{grid-template-columns:1fr;gap:1.6rem;padding-inline-end:.45rem}
+  .blog-list .blog-card,.blog-list .blog-card.blog-featured{grid-column:1/-1}
+  .blog-list:has(> .blog-card:nth-child(3)) .blog-card.blog-featured{grid-row:auto}
+  .blog-list .blog-card{box-shadow:calc(var(--sx)*6px) 6px 0 0 var(--accent)}
+  .blog-list .blog-alert .blog-media{flex:none;min-height:0}
+  .blog-list .blog-alert .blog-media img{position:static;height:auto;aspect-ratio:16/9}
+}
+@media (prefers-reduced-motion:reduce){.blog-list .blog-card{transition:none}}
+.bc-url{font-size:.66rem;letter-spacing:0;padding-inline:.65rem}
+@media (max-width:520px){.bc-url{font-size:.6rem;gap:.3rem}.bc-url svg{display:none}.blog-chrome{gap:.6rem;padding:.55rem .7rem}}
+
+/* ======================================================================
+   From Uiverse.io by Smit-Prajapati - https://uiverse.io/Smit-Prajapati/spicy-rat-83
+   MIT License, Copyright (c) Smit-Prajapati (Smit Prajapati)
+   Adapted as a hover overlay on blog covers. Classes are scoped with the
+   "bx-" prefix; colours come from the active theme (accent / teal) instead
+   of the original gold + slate. The original's card scale(1.1) is dropped
+   because the blog card already lifts (translate) on hover.
+   ====================================================================== */
+.bx-reveal{position:absolute;inset:0;z-index:2;display:grid;place-content:center;overflow:hidden;direction:ltr;
+  pointer-events:none;opacity:0;background:rgba(var(--teal-rgb),.88);transition:opacity .5s ease-in-out}
+.bx-border{position:absolute;inset:0;border:2px solid var(--accent);opacity:0;transform:rotate(10deg);transition:all .5s ease-in-out}
+.bx-content{display:block;transition:all .5s ease-in-out}
+.bx-logo{display:block;height:35px;position:relative;width:33px;overflow:hidden;transition:all 1s ease-in-out}
+.bx-logo1{display:block;height:33px;position:absolute;left:0}
+.bx-logo2{display:block;height:33px;position:absolute;left:33px}
+.bx-logo1 svg,.bx-logo2 svg{height:100%;display:block}
+.bx-hex{fill:var(--accent)}
+.bx-bolt{fill:rgb(var(--teal-rgb))}
+.bx-logo2 svg{padding-bottom:10px;box-sizing:border-box;fill:none;stroke:var(--accent);stroke-width:1px}
+.bx-logo2 text{font:800 22px "Inter",system-ui,sans-serif;fill:none;stroke:var(--accent);stroke-width:1px}
+.bx-trail{position:absolute;right:0;height:100%;width:100%;opacity:0}
+.bx-sub{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);margin-top:30px;color:var(--accent);padding-left:8px;
+  font:500 11px var(--mono);opacity:0;letter-spacing:normal;white-space:nowrap;transition:all .5s ease-in-out .5s}
+.bx-bottom{position:absolute;left:50%;bottom:13px;transform:translateX(-50%);font:500 8px var(--mono);text-transform:uppercase;
+  padding:0 5px 0 8px;color:var(--accent);background:rgb(var(--teal-rgb));opacity:0;letter-spacing:7px;white-space:nowrap;transition:all .5s ease-in-out}
+
+.blog-card:hover .bx-reveal,.blog-card:focus-within .bx-reveal{opacity:1}
+.blog-card:hover .bx-logo{width:134px;animation:bxOpacity 1s ease-in-out}
+.blog-card:hover .bx-border{inset:15px;opacity:1;transform:rotate(0)}
+.blog-card:hover .bx-bottom{letter-spacing:3px;opacity:1;transform:translateX(-50%)}
+.blog-card:hover .bx-sub{opacity:1;letter-spacing:5px}
+.blog-card:hover .bx-trail{animation:bxTrail 1s ease-in-out}
+@media (hover:none){
+  .blog-card:active .bx-reveal{opacity:1}
+  .blog-card:active .bx-logo{width:134px;animation:bxOpacity 1s ease-in-out}
+  .blog-card:active .bx-border{inset:15px;opacity:1;transform:rotate(0)}
+  .blog-card:active .bx-bottom{letter-spacing:3px;opacity:1}
+  .blog-card:active .bx-sub{opacity:1;letter-spacing:5px}
+  .blog-card:active .bx-trail{animation:bxTrail 1s ease-in-out}
+}
+@keyframes bxOpacity{0%{border-right:1px solid transparent}10%{border-right:1px solid var(--accent)}80%{border-right:1px solid var(--accent)}100%{border-right:1px solid transparent}}
+@keyframes bxTrail{
+  0%{background:linear-gradient(90deg,rgba(var(--accent-rgb),0) 90%,var(--accent) 100%);opacity:0}
+  30%{background:linear-gradient(90deg,rgba(var(--accent-rgb),0) 70%,var(--accent) 100%);opacity:1}
+  70%{background:linear-gradient(90deg,rgba(var(--accent-rgb),0) 70%,var(--accent) 100%);opacity:1}
+  95%{background:linear-gradient(90deg,rgba(var(--accent-rgb),0) 90%,var(--accent) 100%);opacity:0}
+}
+@media (prefers-reduced-motion:reduce){.bx-reveal,.bx-border,.bx-content,.bx-logo,.bx-sub,.bx-bottom{transition:none}.blog-card:hover .bx-logo,.blog-card:hover .bx-trail{animation:none}}
