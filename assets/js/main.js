@@ -28,6 +28,11 @@ const syncTheme = () => {
   $$("[data-theme-opt]").forEach((b) =>
     b.setAttribute("aria-checked", String(b.dataset.themeOpt === t)),
   );
+  /* theme colours card: print each swatch's hex (read from the theme's --tpc-N tokens) */
+  const cs = getComputedStyle(root);
+  $$("[data-tpc-name]").forEach((el) => {
+    el.textContent = cs.getPropertyValue("--tpc-" + el.dataset.tpcName).trim().replace("#", "").toUpperCase();
+  });
   $$('meta[name="theme-color"]').forEach((el) => {
     el.removeAttribute("media");
     el.setAttribute("content", THEMES[t].color);
