@@ -16,6 +16,7 @@
     if (em) em.textContent = count(b.dataset.f);
   });
 
+  list.dataset.shown = String(cards.length);
   function apply(f) {
     var shown = 0;
     cards.forEach(function (c) {
@@ -29,6 +30,7 @@
       }
     });
     btns.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.f === f)); });
+    list.dataset.shown = String(shown);
     if (empty) empty.hidden = shown > 0;
   }
   group.addEventListener("click", function (e) {
