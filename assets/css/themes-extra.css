@@ -99,3 +99,121 @@ html:has(.theme-menu:not([hidden])) #island { visibility: hidden; }
 .theme-menu .theme-pill { transition: none; }
 .theme-menu .theme-pill:hover { transform: none; }
 }
+
+/* ═══ Theme colours card (inside the theme menu) ═══
+   From Uiverse.io by Tsiangana - https://uiverse.io/Tsiangana/brave-kangaroo-28
+   MIT License, Copyright (c) Tsiangana (Tsiangana Zau)
+   Classes are prefixed "tpc-" so they cannot clash with the site's own .card / .circle / .component…
+   The four swatch colours come from --tpc-1…--tpc-4, set per theme in assets/css/themes/*.css. */
+.theme-menu .tpc {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: center;
+  padding-top: 4rem; /* room for the circle that pops out above the card */
+  direction: ltr; /* the card is a fixed physical layout, keep it the same in RTL */
+}
+.tpc-board {
+  position: relative;
+  width: 320px;
+  height: 220px;
+  perspective: 1000px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 1px 1px 20px #c7c7c7;
+}
+.tpc-board .tpc-ico { width: 22px; height: 22px; fill: currentColor; display: block; }
+.tpc-row {
+  width: 100%;
+  height: 180px;
+  position: absolute;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.tpc-badge {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #fff;
+  color: #222;
+  position: absolute;
+  top: -60px;
+  box-shadow: 1px 1px 8px #c7c7c7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.tpc-swatch {
+  width: 80px;
+  height: 180px;
+  cursor: pointer;
+  transition: 0.3s linear;
+  overflow: hidden;
+  background-color: var(--tpc-n);
+}
+.tpc-swatch:hover {
+  width: 120px;
+  transition: 0.4s linear;
+}
+.tpc-badge + .tpc-swatch { border-radius: 0 0 0 10px; }
+.tpc-swatch:last-child { border-radius: 0 0 10px 0; }
+.tpc-hit {
+  cursor: pointer;
+  transition: background-color 0.3s;
+  position: absolute;
+  bottom: 0;
+  width: 80px;
+  height: 150px;
+}
+.tpc-dot {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #fff;
+  position: absolute;
+  top: -60px;
+  left: 135px;
+  box-shadow: 1px 1px 8px #c7c7c7;
+  align-items: center;
+  justify-content: center;
+  display: none;
+}
+.tpc-hit:hover + .tpc-dot {
+  background-color: var(--tpc-n);
+  display: flex;
+  color: #fff;
+  animation: tpcSpin 1512ms 1 ease-out;
+}
+.tpc-name {
+  width: 100%;
+  height: 30px;
+  background-color: #fff;
+  color: #222;
+  text-align: center;
+  font-size: 11px;
+  font-family: Roboto, var(--sans);
+  font-weight: 550;
+  line-height: 30px;
+}
+.tpc-label {
+  width: 100px;
+  display: block;
+  transform: rotate(-90deg);
+  position: absolute;
+  bottom: 40px;
+  margin-left: -41px;
+  padding-left: 5px;
+  color: #fff;
+  font-size: 15px;
+  font-family: sans-serif;
+  font-weight: 500;
+  white-space: nowrap;
+}
+@keyframes tpcSpin {
+  to { transform: rotate(360deg) translate(0px, 0px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tpc-swatch, .tpc-swatch:hover { transition: none; }
+  .tpc-hit:hover + .tpc-dot { animation: none; }
+}
