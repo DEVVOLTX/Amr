@@ -21,11 +21,13 @@
 [data-theme="crimson"] .cf[data-tone="net"]  { --cf: #4a2226; --cf-d: #2d1215; }
 [data-theme="crimson"] .cf[data-tone="lang"] { --cf: #e0612d; --cf-d: #c24a1c; }
 [data-theme="crimson"] .cf[data-tone="sec"]  { --cf: #8e1f45; --cf-d: #651230; }
+[data-theme="crimson"] .cf[data-tone="edu"]  { --cf: #e62b1e; --cf-d: #b81c12; }
 [data-theme="azure"] .cf { --ink: #0f1a2e; --ink-dim: #4a5b78; }
 [data-theme="azure"] .cf[data-tone="prog"] { --cf: #3b7bf6; --cf-d: #2457d6; }
 [data-theme="azure"] .cf[data-tone="net"]  { --cf: #12a0c0; --cf-d: #0b7a96; }
 [data-theme="azure"] .cf[data-tone="lang"] { --cf: #8b6cf7; --cf-d: #6a47e0; }
 [data-theme="azure"] .cf[data-tone="sec"]  { --cf: #163a7a; --cf-d: #0e2859; }
+[data-theme="azure"] .cf[data-tone="edu"]  { --cf: #e0453a; --cf-d: #b82f26; }
 
 /* ── folder card ── */
 .cf-btn {
