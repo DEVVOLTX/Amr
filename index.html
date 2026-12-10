@@ -1540,6 +1540,12 @@ html[data-fx="off"] .hero .hero-word, html[data-fx="off"] .hero .hero-word-ar { 
       </div>
     </dialog>
 
+    <!-- Hidden stubs: main.js writes the game best-score/leaderboard nodes unconditionally
+         at load. The Hand Platformer card that used to hold them is now a project row,
+         so these two keep main.js from throwing (which used to stop the intro loader). -->
+    <ol id="gm-lb" hidden></ol>
+    <p id="gm-none" hidden></p>
+
     <script src="assets/js/i18n.js" defer></script>
     <script src="assets/js/blog.js" defer></script>
     <script src="assets/js/main.js" defer></script>
