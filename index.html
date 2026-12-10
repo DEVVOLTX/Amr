@@ -4,10 +4,10 @@
     <meta charset="utf-8" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>Amr Essam | Full-Stack Developer, Game Dev &amp; Cybersecurity</title>
+<title>Amr Essam | Student &amp; Aspiring Developer</title>
     <meta
       name="description"
-      content="Amr Essam is a Software Engineering student from Kafr El Dawar, Egypt. Full-Stack Developer, Game Developer, Cybersecurity Enthusiast & Graphic Designer."
+      content="Amr Essam is a student and aspiring developer from Kafr El Dawar, Egypt. Building websites, apps, games and creative visual projects."
     />
     <meta name="author" content="Amr Essam" />
     <meta
@@ -28,7 +28,7 @@
     <meta property="og:url" content="https://amressam.is-a.dev/" />
     <meta
       property="og:title"
-      content="Amr Essam — Full-Stack Developer & Creative Designer"
+      content="Amr Essam — Student & Aspiring Developer"
     />
     <meta
       property="og:description"
@@ -49,7 +49,7 @@
     <meta name="twitter:site" content="@Amr2043275" />
     <meta
       name="twitter:title"
-      content="Amr Essam — Full-Stack Developer & Creative Designer"
+      content="Amr Essam — Student & Aspiring Developer"
     />
     <meta
       name="twitter:description"
@@ -79,7 +79,7 @@
         "name": "Amr Essam",
         "url": "https://amressam.is-a.dev/",
         "image": "https://amressam.is-a.dev/assets/images/avatar/avatar.png",
-        "jobTitle": "Full-Stack Developer",
+        "jobTitle": "Student & Aspiring Developer",
         "email": "amrt6509@gmail.com",
         "sameAs": [
           "https://github.com/DEVVOLTX",
@@ -181,7 +181,96 @@
     </script>
 
       <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Blog", "name": "Amr Essam — Blog", "url": "https://amressam.is-a.dev/#blog", "author": {"@type": "Person", "name": "Amr Essam"}, "blogPost": [{"@type": "BlogPosting", "headline": "GDG Damanhour × Creativa — يوم ما يتنسيش", "datePublished": "2026-11-22", "url": "https://amressam.is-a.dev/blog/gdg-creativa-article.html", "image": "https://amressam.is-a.dev/assets/images/social/gdg-creativa-og.jpg"}]}</script>
-  </head>
+  
+<style>
+/* ===== Arabic hero word = same box, same place, same gradient as the PORTFOLIO svg ===== */
+html:not([lang="ar"]) .hero .hero-word-ar { display: none; }
+html[lang="ar"] .hero .hero-word { display: none; }
+html[lang="ar"] .hero > div.hero-word-ar {
+  display: block;
+  position: absolute;
+  top: 5.2rem;
+  left: 50%;
+  width: min(100vw, 1400px);
+  height: calc(min(100vw, 1400px) * 0.235);
+  transform: translateX(-50%);
+  z-index: -1;
+  overflow: visible;
+  pointer-events: none;
+  user-select: none;
+  font-family: "Cairo", var(--sans);
+  font-weight: 900;
+  letter-spacing: 0;
+  font-size: calc(min(100vw, 1400px) * 0.3071);
+  background-image: linear-gradient(180deg,
+      rgba(var(--accent-rgb), 0.95) 0%,
+      rgba(var(--teal-rgb), 0.85) 60%,
+      rgba(var(--teal-rgb), 0) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+html[lang="ar"] .hero .hero-word-ar > span {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  white-space: nowrap;
+  line-height: 1;
+  top: 0;
+  transform: translateY(0.0316em);
+}
+@media (max-width: 999px) {
+  html[lang="ar"] .hero .hero-word-ar {
+    height: min(32vw, 240px);
+    font-size: calc(94vw / 3.161);
+  }
+  html[lang="ar"] .hero .hero-word-ar > span { transform: translateY(0.2289em); }
+}
+@media (min-width: 751px) and (max-width: 999px) {
+  html[lang="ar"] .hero .hero-word-ar > span { transform: translateY(0.0856em); }
+}
+</style>
+
+<style id="mv-style">
+/* ===== Motion pass: hero word, section labels, project rows, stat numbers ===== */
+html.mv .hero { --mv-p: 0px; }
+html.mv .hero .hero-word { translate: 0 var(--mv-p); clip-path: inset(0 0 101% 0); }
+html.mv-ready .hero .hero-word { animation: mvWipe 1.15s cubic-bezier(.22,.61,.36,1) .12s forwards; }
+@keyframes mvWipe { to { clip-path: inset(0 0 0 0); } }
+html.mv .hero .hero-word-ar { opacity: 0; }
+html.mv-ready .hero .hero-word-ar { animation: mvWordRise 1.15s cubic-bezier(.22,.61,.36,1) .12s forwards; }
+@keyframes mvWordRise {
+  from { opacity: 0; translate: 0 calc(var(--mv-p) + 70px); }
+  to { opacity: 1; translate: 0 var(--mv-p); }
+}
+html.mv .label b { position: relative; z-index: 0; }
+html.mv .label b::before {
+  content: ""; position: absolute; z-index: -1; inset: -0.3em -0.5em;
+  background: rgba(var(--accent-rgb), 0.16);
+  transform-origin: left center; scale: 0 1; opacity: 0;
+}
+html[dir="rtl"] .label b::before { transform-origin: right center; }
+html.mv .label.mv-in b::before { animation: mvMark 1.5s cubic-bezier(.3,.7,.3,1) .1s both; }
+@keyframes mvMark {
+  0% { scale: 0 1; opacity: 1; }
+  38% { scale: 1 1; opacity: 1; }
+  62% { scale: 1 1; opacity: 1; }
+  100% { scale: 1 1; opacity: 0; }
+}
+html.mv .idx-row { opacity: 0; translate: 0 22px; }
+html.mv .idx-row.mv-in {
+  opacity: 1; translate: 0 0;
+  transition: opacity .55s ease, translate .7s cubic-bezier(.22,.61,.36,1);
+  transition-delay: calc(var(--mv-i, 0) * 55ms);
+}
+html.mv .stats b.mv-pop { animation: mvPop .55s cubic-bezier(.22,.61,.36,1); }
+@keyframes mvPop { 0% { scale: 1; } 45% { scale: 1.16; } 100% { scale: 1; } }
+html[data-fx="off"] .idx-row { opacity: 1 !important; translate: none !important; }
+html[data-fx="off"] .hero .hero-word, html[data-fx="off"] .hero .hero-word-ar { opacity: 1 !important; clip-path: none !important; }
+</style>
+</head>
   <body>
     <a class="skip" href="#hero">Skip to content</a>
     <div id="progress" aria-hidden="true"></div>
@@ -371,6 +460,7 @@
           </defs>
           <text x="0" y="215" textLength="1000" lengthAdjust="spacingAndGlyphs" fill="url(#hwg)" font-family="Anton, Impact, 'Arial Narrow Bold', sans-serif" font-size="250">PORTFOLIO</text>
         </svg>
+        <div class="hero-word-ar" aria-hidden="true"><span>أعمالي</span></div>
         <div class="avatar" data-rise style="--i: 4">
           <img
             class="av av-crimson"
@@ -395,13 +485,14 @@
         </div>
         <div>
           <p class="tag-line" data-rise style="--i: 0" data-i18n="tagline">
-            SOFTWARE ENGINEER & CREATIVE DEVELOPER
+            STUDENT &amp; ASPIRING DEVELOPER
           </p>
           <h1 class="name" data-rise style="--i: 1">
             <span data-i18n="name1">AMR</span><em data-i18n="name2">ESSAM</em>
           </h1>
           <p class="role" data-rise style="--i: 2">
-            <span id="typed">Full-Stack Developer</span>
+            <a class="role-handle" href="https://github.com/DEVVOLTX" target="_blank" rel="noopener noreferrer" translate="no">@DevVoltX</a>
+            <span id="typed">Student &amp; Aspiring Developer</span>
           </p>
           <p class="lead" data-rise style="--i: 3" data-i18n="lead">
             Software Engineering student based in Kafr El Dawar, Egypt. Building
@@ -431,7 +522,7 @@
           </div>
           <div class="stats" data-rise style="--i: 5">
             <div>
-              <b data-count="10">10</b
+              <b data-count="9">9</b
               ><span data-i18n="stat_projects">PROJECTS</span>
             </div>
             <div>
@@ -484,513 +575,373 @@
         </div>
       </section>
 
-      <!-- 02 PROJECTS -->
+      <!-- 02 PROJECTS — editorial index; clicking a row opens the project overlay (assets/js/projects.js) -->
       <section class="wrap" id="projects">
         <h2 class="label" data-i18n="lbl_projects"><b>02 /</b>PROJECTS</h2>
-        <div class="reveal" id="project-list">
-          <div class="proj-filter" id="proj-filter" role="group" aria-label="Filter projects">
-            <button type="button" class="pf" data-f="all" aria-pressed="true" data-i18n="flt_all">All</button>
-            <button type="button" class="pf" data-f="web" aria-pressed="false" data-i18n="flt_web">Web</button>
-            <button type="button" class="pf" data-f="game" aria-pressed="false" data-i18n="flt_game">Games</button>
-            <button type="button" class="pf" data-f="apps" aria-pressed="false" data-i18n="flt_apps">Tools &amp; Apps</button>
-          </div>
-          <div class="feat" id="feat" role="region" aria-roledescription="carousel" aria-label="Featured projects">
-            <div class="feat-track" id="feat-track">
-            <article class="feat-card" data-cat="game" id="game-project" role="group" aria-roledescription="slide" aria-label="1 / 6">
-              <div class="feat-media">
-                <button
-                class="game-poster"
-                type="button"
-                data-play
-                aria-label="Play HAND PLATFORMER now"
-              >
-                <svg
-                  viewBox="0 0 640 400"
-                  xmlns="http://www.w3.org/2000/svg"
-                  role="img"
-                  aria-label="Hand Platformer key art: an open hand controlling a small character on a teal platform"
-                  preserveAspectRatio="xMidYMid slice"
-                >
-                  <defs>
-                    <radialGradient id="gpg" cx="50%" cy="38%" r="55%">
-                      <stop
-                        offset="0"
-                        stop-color="#00D4E8"
-                        stop-opacity=".22"
-                      />
-                      <stop offset="1" stop-color="#00D4E8" stop-opacity="0" />
-                    </radialGradient>
-                    <linearGradient id="gpb" x1="0" y1="0" x2="0" y2="1">
-                      <stop offset="0" stop-color="#0A1A20" />
-                      <stop offset="1" stop-color="#070B0E" />
-                    </linearGradient>
-                  </defs>
-                  <rect width="640" height="400" fill="url(#gpb)" />
-                  <rect width="640" height="400" fill="url(#gpg)" />
-                  <g fill="#B9DCE5" opacity=".45">
-                    <rect x="60" y="48" width="2" height="2" />
-                    <rect x="540" y="70" width="2" height="2" />
-                    <rect x="590" y="260" width="2" height="2" />
-                    <rect x="30" y="180" width="2" height="2" />
-                    <rect x="250" y="30" width="2" height="2" />
-                    <rect x="420" y="40" width="2" height="2" />
-                  </g>
-                  <g transform="translate(70 -2) scale(1.22)">
-                    <g
-                      fill="none"
-                      stroke="#00D4E8"
-                      stroke-width="2.4"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      opacity=".9"
-                    >
-                      <polyline
-                        points="300,235 272,222 250,200 236,178 228,158"
-                      />
-                      <polyline points="300,235 282,180" />
-                      <polyline points="282,180 276,148 272,124 270,102" />
-                      <polyline points="302,175 302,140 302,113 302,90" />
-                      <polyline points="322,180 328,148 331,125 333,104" />
-                      <polyline points="340,196 352,172 360,154 366,138" />
-                      <polyline points="282,180 302,175 322,180 340,196" />
-                      <polyline points="300,235 340,196" />
-                    </g>
-                    <g fill="#00D4E8">
-                      <circle cx="300" cy="235" r="3.6" />
-                      <circle cx="272" cy="222" r="3.6" />
-                      <circle cx="250" cy="200" r="3.6" />
-                      <circle cx="236" cy="178" r="3.6" />
-                      <circle cx="228" cy="158" r="3.6" />
-                      <circle cx="282" cy="180" r="3.6" />
-                      <circle cx="276" cy="148" r="3.6" />
-                      <circle cx="272" cy="124" r="3.6" />
-                      <circle cx="270" cy="102" r="3.6" />
-                      <circle cx="302" cy="175" r="3.6" />
-                      <circle cx="302" cy="140" r="3.6" />
-                      <circle cx="302" cy="113" r="3.6" />
-                      <circle cx="302" cy="90" r="3.6" />
-                      <circle cx="322" cy="180" r="3.6" />
-                      <circle cx="328" cy="148" r="3.6" />
-                      <circle cx="331" cy="125" r="3.6" />
-                      <circle cx="333" cy="104" r="3.6" />
-                      <circle cx="340" cy="196" r="3.6" />
-                      <circle cx="352" cy="172" r="3.6" />
-                      <circle cx="360" cy="154" r="3.6" />
-                      <circle cx="366" cy="138" r="3.6" />
-                    </g>
-                  </g>
-                  <g fill="#0B5965">
-                    <rect x="0" y="330" width="640" height="70" />
-                    <rect x="90" y="270" width="150" height="14" />
-                    <rect x="520" y="215" width="110" height="14" />
-                  </g>
-                  <g fill="#00D4E8">
-                    <rect x="0" y="330" width="640" height="3" />
-                    <rect x="90" y="270" width="150" height="3" />
-                    <rect x="520" y="215" width="110" height="3" />
-                  </g>
-                  <g fill="#ff4d6d">
-                    <path d="M452 330l7-18 7 18z" />
-                    <path d="M466 330l7-18 7 18z" />
-                    <path d="M480 330l7-18 7 18z" />
-                    <path d="M494 330l7-18 7 18z" />
-                  </g>
-                  <g>
-                    <rect
-                      x="560"
-                      y="191"
-                      width="28"
-                      height="24"
-                      fill="#ff6b6b"
-                      transform="translate(-20 0)"
-                    />
-                    <rect x="545" y="197" width="5" height="5" fill="#fff" />
-                    <rect x="557" y="197" width="5" height="5" fill="#fff" />
-                  </g>
-                  <g fill="#FFD166">
-                    <circle cx="120" cy="250" r="9" />
-                    <circle cx="168" cy="214" r="9" />
-                    <circle cx="216" cy="250" r="9" />
-                    <circle cx="606" cy="190" r="9" />
-                    <circle cx="590" cy="150" r="9" />
-                  </g>
-                  <g>
-                    <rect
-                      x="150"
-                      y="230"
-                      width="30"
-                      height="40"
-                      fill="#B9DCE5"
-                    />
-                    <circle cx="172" cy="242" r="4" fill="#070B0E" />
-                  </g>
-                  <g
-                    stroke="#00D4E8"
-                    stroke-width="1.6"
-                    stroke-dasharray="3 6"
-                    fill="none"
-                    opacity=".6"
-                  >
-                    <path d="M310 185 C 270 200, 210 200, 168 228" />
-                  </g>
-                </svg>
-                <span class="gp-play" aria-hidden="true"><i></i></span>
-                <span class="gp-best" data-game-chip hidden
-                  ><small data-i18n="gm_best">BEST SCORE</small
-                  ><b data-game-best>0</b></span
-                >
+        <div class="proj-filter" id="proj-filter" role="group" aria-label="Filter projects">
+          <button type="button" class="pf" data-f="all" aria-pressed="true" data-i18n="flt_all">All</button>
+          <button type="button" class="pf" data-f="web" aria-pressed="false" data-i18n="flt_web">Web</button>
+          <button type="button" class="pf" data-f="game" aria-pressed="false" data-i18n="flt_game">Games</button>
+          <button type="button" class="pf" data-f="apps" aria-pressed="false" data-i18n="flt_apps">Tools &amp; Apps</button>
+        </div>
+
+        <div class="idx">
+          <ol class="idx-list" id="proj-index">
+            <li class="idx-row" data-cat="web apps" data-key="volthub">
+              <button class="idx-btn" type="button" data-proj="volthub" aria-haspopup="dialog" aria-controls="pj-volthub">
+                <span class="idx-no" aria-hidden="true">01</span>
+                <span class="idx-mark" aria-hidden="true"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAHNElEQVR4nO2YS6hkRxnHf1/16b7d9zkzeuPlRodEMca3ojAhqFloBFGICx8bt4Lu3bnJNpCFCLoSg7hwFkKy0vhYKBIXZqEIARE3ggYnmUw7N7fvo/uc+lzU41TVOd333nGiiVhw+lR/9fr/v1fVKdn6yMeUviKSvxEQ91+yPhKb277FHFosoQpRpLFdszbNx5Zz+FL1Noi4AeGNgLi3BDkJ2BR8SrAgEgGKeODpBIqoEqmck0SV/9UcWIljmTCATq3V27VVinZIpFRWlRxj1wJCV/tGkTi18f200HYBXlJZABrmEEcGUCnbreslCjYAJrFCIusQiKATUKJuFVFQE13JgfCuFJUi3gilBXz8oKimmpdE4+rljkQEGt8JLl1GoCQSQKnXfAQf8bT+Lwn47J1oTQURRUODD9jcbXw/tUk8LI+FSuPQ0vsC0LBgDj6Nv4jTE2mHh3qwoh8Ysk6xpHZqWshSfK5uMrn29F0WUSE5xfSa4BVJHczVU2JSjF21xjI8XtbjQqnW8O7kR4SgDR7VIvZtqQXSVOvcQPxcGsUuOYSAjVzSfUJDbKT/23eVZ5ych6TeFaYPrlDyTQWmFBo3v3VgItBS+1mG8aRVnSMtCeZquf1Sv1cvSdMgRR2nCEOSiTzZpnHJygBWvObb7NOtr/LrnLFx5iojPcjotnU0kZmp/RWBgdP8YPcyZmPdWaDcH7I1KdZKZSUO95gUf+dhhazQicYtQVw2MsbxmIzZ+czD3u9dJ5We8Wett+Qx5xrB8plFC20FmAODnizYfvQaw3t3sbdnUJlsjnbsxdbMLNCjixVP6YtL2kTQec3o6h7bn32YxYs3e1zuTtboPv07cVm0Uyn8s/zvnp3PP4LZmFC/PEWtdTv6RR/S/7T//Zo9BJTOWcbiz3CxEidUaxFjwFoUgxjBzo7Z+tQ1Jh96J/bwmGb6Kljr+qi6uirq3/njZbaPQKKslsBZqs8PX1Fm/UDj68Ytpos5w7dcYeexR9DTBTIw1Lf+6UE1EbwDiHuHesfPadcuPcy/Ky3dIuy8EaslnjhjX28JxWksEDKCLhp2vvBJqstb2NkJ2jTUtw5QFG0sNDZqWRPNqtqkniBWj7BMpZ6By0J9pkxltm8R693CLyiCzo7ZfOj9bD70AZrDY2RY0Ryd0BzOkhOu7wuJW9kuEbsESyFbGcRZNFh1uR2LO04YFw7WWUNtzeDKNpe//Gm0rt24ytDcuk194xbYBs0UAWY0TMDaVsO2/R5orUTbHi2SHebSg0kCXdWB9RpTY3yLRa0/ZRqDns65/MVHGe7vYg9mMTZkMGDz4x92+0LI/yLYwyNmz7+QBbKSaju4ZxITEXh7dpP1d7y3NUF5kvQfK24TNe3/eO4XqAZwsmD92vvY++ZX0dN5Ow+AMZi1UdSRNg2D7U1e+f4z3HzqGcx4zQW3FtoOHzQrtF9YoMeBVGLWbF1HUTHRKCxqZH2NK1/5HDQWbSxiPDkjYC12duRmtIoZjzj6/Z+YXn/WuVDTOFcJblSCtUn66SOgfQRCNvITqITrlIDau48x6HzBPV/7EpMPPkBz+5DB2obvYrEn82gFZwALVcX0+k9pZkfIeOQ03TkurND+SgukwAsraAAQPvCNYOc1w90rmM0JB88+R4wdVczGhPG772/Dqmkw21u8+qvfcfjcH5DxCG3q3ryv59Q+gEzue7BrgiW3ctIXI94KYkJmMujxCZuf+Cj7j38de3Tqug4r6ukBf/vGk9Q3p21a7dGyprIV4LsWKEu0iLOEGqfheDunAtogw8p/VoIMBujcMH7gKlQVqieO+GDAy9+9zuLvN5DJGtRNNHK2YaH990EXIpC5UkipCo2AcbcUJYk41Lp8PnzbnnOBpsFcusT0+k84/PXzyPoYFnXrWqvAxyNMP/jlBFLg2W6GW0BSEhC/ZgSoG8xkzOjePfR0jtna4PiPf+aVp55GRsMEvEaAEXx0+VL7CZGSgC5ryfY3zyLc74Rgk/ABGVgKWtes7e9SvfmSO/8cnfDSt35AMzt2BKyNC7Q8NF84I5GC6SFw5mlUSeIA0tu54GqKl4tBFzXD/XswGxNkWHHjOz/i+IW/YDbWXdYpFdQLvq9tKYGzO2Ux0UcCCBbSumH41j2qN11i+uOfM336F8hkjC4WBfhy3YuDPz+BFnkOoLxh8AE4ec/bmf/1RV769g/dpUvd5P68CvhS2TIC5+0ZtSYZ5oxY0zCYjBld3ecfT3yPxY2b7jrF3wt18Rdrn+Hv/QTObYFkFef0SXbysXAyZ/Su+zn42W84+OVvMRsTqBd0P4i6U14UeCiytnffnY3MZvE/1mJ2ttDTU/R0URxL0qLZ698pd2CBnpLEhJ3e9pdaQjzPd/revXL+GDhPsfiLXU2uEV/bcncskBZdUn+Nyt0n8B8uZ+zEr/+y/Cz0Bin/Cy70fwL/1WLO7vL6Lm94C/wLflGyRAd8T4AAAAAASUVORK5CYII=" alt="" width="48" height="48" decoding="async" /></span>
+                <span class="idx-name">VOLTHUB</span>
+                <span class="idx-meta"><span class="idx-cat" data-i18n="t_learn">Web / Learning Platform</span><time datetime="2026">2026</time></span>
+                <span class="idx-arw" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
               </button>
-                <span class="feat-year"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01M16 18h.01"/></svg><time datetime="2026">2026</time></span>
-                <span class="feat-cat" data-i18n="t_gamecv">Game / Computer Vision</span>
-                <div class="feat-cap">
-                  <div>
-                    <small class="feat-kicker" data-i18n="feat_work">FEATURED WORK</small>
-                    <h3>HAND PLATFORMER</h3>
-                  </div>
-                  <span class="feat-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-                </div>
-              </div>
-              <div class="feat-body">
-                <p data-i18n="p6_h">A platformer you play with your bare hand.</p>
-                <ul class="feat-tags"><li>MEDIAPIPE</li><li>HAND TRACKING</li><li>JAVASCRIPT</li><li>CANVAS</li><li>PWA</li></ul>
-                <div class="feat-actions">
-                  <button class="btn-play bp-wide" type="button" data-play>
-                    <span class="bp-label" data-i18n="btn_play">▶ PLAY NOW</span>
-                    <span class="bp-clip" aria-hidden="true">
-                      <span class="bp-corner bp-lt"></span><span class="bp-corner bp-rb"></span><span class="bp-corner bp-rt"></span><span class="bp-corner bp-lb"></span>
-                    </span>
-                    <span class="bp-arrow bp-ar" aria-hidden="true"></span>
-                    <span class="bp-arrow bp-al" aria-hidden="true"></span>
-                  </button>
-                  <a class="feat-alt" href="play/hand-platformer/" target="_blank" rel="noopener" data-i18n="btn_open">↗ OPEN FULL PAGE</a>
-                </div>
-                <details class="feat-lb">
-                  <summary data-i18n="feat_lb">LEADERBOARD</summary>
-                  <div class="game-board">
-                <div class="gb-best">
-                  <small data-i18n="gm_best">BEST SCORE</small
-                  ><b data-game-best>0</b>
-                </div>
-                <div class="gb-top">
-                  <small data-i18n="gm_top">TOP PLAYERS</small>
-                  <ol id="gm-lb"></ol>
-                  <p id="gm-none" data-i18n="gm_none">
-                    No scores yet. Be the first on the board!
-                  </p>
-                </div>
-              </div>
-                </details>
-              </div>
-            </article>
+            </li>
+            <li class="idx-row" data-cat="web apps" data-key="zenith">
+              <button class="idx-btn" type="button" data-proj="zenith" aria-haspopup="dialog" aria-controls="pj-zenith">
+                <span class="idx-no" aria-hidden="true">02</span>
+                <span class="idx-mark" aria-hidden="true"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAEAUlEQVR4nO3dy3nTQACFUdkfFZBuQmthRVoj3YQWwoIvwXH80HNGM/ecPbEW99dIXpjDUNnT4+tb7WugnueXh0PNzy/+4QbPLaWDKPJhRs8cJWLY9AMMnzVsGcImf9jw2cIWIaz6Bw2fEtYMYZU/ZPjUsEYIx6V/wPipZY3tLQrA+Klt6QZnHSGGzx7NeSSafAIYP3s1Z5uTAjB+9m7qRkcHYPy0YspWRwVg/LRm7GYXfw0KLbsbgLs/rRqz3ZsBGD+tu7fhqwEYP724tWXvAES7GIC7P725tmknANG+BODuT68ubdsJQLRPAbj707vzjTsBiPYRgLs/KU637gQgmgCIdhwGjz/ked+8E4BoAiCaAIh28PxPMicA0QRANAEQTQBEEwDRBEA0ARBNAEQTANEEQDQBEE0ARBMA0QRANAEQTQBEEwDRBEA0ARBNAET7VvsCtvDr9/fal9Clnz/+1L6E1TkBiCYAogmAaAIgmgCIJgCiCYBoAiCaAIgmAKIJgGgCIJoAiCYAogmAaAIgmgCIJgCiCYBoAiCaAIgmAKIJgGiHp8fXt9oXwX97/U2jHn8TaBicALti/OV1+ctwrTH8epwAlRl/XQKoyPjrE0Alxr8P3gEKM/x9cQIUZPz7I4BCjH+fBFCA8e+Xd4ANGf7+OQE2YvxtEMAGjL8dAliZ8bdFACsy/vZ4CV6B4bfLCbCQ8bdNAAsYf/sEMJPx98E7wESG3xcnwATG3x8BjGT8fRLACMbfL+8ANxh+/5wAVxh/BgFcYPw5BHDG+LMI4ITx5/ESPBh+svgTwPizRQdg/MQGYPwMQ+A7gOFzKuoEMH7OxQRg/FwSEYDxc03X7wCGzz3dngDGzxhd/i+Rex1/63qMt9sTAMYQANEEQDQBEE0ARBMA0QRANAEQTQBEEwDRBEA0ARBNAEQTANEEQDQBEE0ARBMA0QRANAEQTQBEEwDRBEC0Ln8XCMZyAhBNAEQTANEEQDQBEE0ARBMA0QRANAEQTQBEEwDRBEA0ARBNAEQTANEEQDQBEE0ARBMA0QRAtOPzy8Oh9kVADc8vDwcnANEEQDQBEO04DP+ehWpfCJT0vnknANEEQLSPADwGkeJ0604Aon0KwClA78437gQg2pcAnAL06tK2nQBEuxiAU4DeXNu0E4BoVwNwCtCLW1u+eQKIgNbd2/DdRyAR0Kox2/UOQLRRATgFaM3YzY4+AURAK6ZsddIjkAjYu6kbnfwOIAL2as42F4356fH1bcm/hzUsuSkv+hbIaUBtSze4+GtQEVDLGttbdbweiShhzZvuJndvIbCFLZ42Nn18EQJr2PIxu8jzuxCYo8T7ZfEXWDFwS+kvVap/gyOIbLW/RfwLFBoy1eCbyAQAAAAASUVORK5CYII=" alt="" width="192" height="192" decoding="async" /></span>
+                <span class="idx-name">ZENITH</span>
+                <span class="idx-meta"><span class="idx-cat" data-i18n="t_planner">Web / Productivity</span><time datetime="2026">2026</time></span>
+                <span class="idx-arw" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+              </button>
+            </li>
+            <li class="idx-row" data-cat="game" data-key="hand-platformer">
+              <button class="idx-btn" type="button" data-proj="hand-platformer" aria-haspopup="dialog" aria-controls="pj-hand-platformer">
+                <span class="idx-no" aria-hidden="true">03</span>
+                <span class="idx-mark idx-mark--ring" aria-hidden="true"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAWfmNhQlgAABZ+anVtYgAAAB5qdW1kYzJwYQARABCAAACqADibcQNjMnBhAAAAFlhqdW1iAAAAR2p1bWRjMm1hABEAEIAAAKoAOJtxA3VybjpjMnBhOjk2OWQzMDU2LWZkM2QtNDJiNS1iYTcyLWM4MDJkYmE2ZTU4YQAAAAOTanVtYgAAAClqdW1kYzJhcwARABCAAACqADibcQNjMnBhLmFzc2VydGlvbnMAAAAAuGp1bWIAAABEanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5pbmdyZWRpZW50LnYzAAAAABhjMnNoC8iL002W6E/jJ7/EiTuAMwAAAGxjYm9yo2lkYzpmb3JtYXRpaW1hZ2UvcG5namluc3RhbmNlSUR4LHhtcDppaWQ6ODcyMmM5OWEtMGVlYS00MjYyLWIzNDItMDBjOWNjYmZiOTNibHJlbGF0aW9uc2hpcGhwYXJlbnRPZgAAAeJqdW1iAAAAQWp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuYWN0aW9ucy52MgAAAAAYYzJzaPkgIi4+s9MM3soP8qyujQ4AAAGZY2JvcqJnYWN0aW9uc4KiZmFjdGlvbmtjMnBhLm9wZW5lZGpwYXJhbWV0ZXJzoWtpbmdyZWRpZW50c4GiY3VybHgtc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5pbmdyZWRpZW50LnYzZGhhc2hYIE59X5CUPKKsq6thGRpOVaKO+ERnyrSipss3t4C6rHbYpGZhY3Rpb254HWNvbS5hbnRocm9waWMuY2xhdWRlLnByb3ZpZGVkanBhcmFtZXRlcnOheB9jb20uYW50aHJvcGljLm9yaWdpbi1jb25maWRlbmNlZ3Vua25vd25rZGVzY3JpcHRpb254ZkNsYXVkZSBwcm92aWRlZCB0aGlzIGZpbGUgYXQgdGhlIHJlcXVlc3Qgb2YgYSB1c2VyIGFuZCBtYXkgaGF2ZSBjcmVhdGVkIG9yIG1vZGlmaWVkIHRoZSBmaWxlIGNvbnRlbnRzLm1zb2Z0d2FyZUFnZW50oWRuYW1lZkNsYXVkZXJhbGxBY3Rpb25zSW5jbHVkZWT1AAAAyGp1bWIAAABAanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5oYXNoLmRhdGEAAAAAGGMyc2iR3Q592yKhE5FS27mSQmSsAAAAgGNib3KlY2FsZ2ZzaGEyNTZjcGFkTQAAAAAAAAAAAAAAAABkaGFzaFgg3QfWh+5BBpVfXOZ/xhbGDPz1VkjGGhFuM3ZWOQ1e4vlkbmFtZW5qdW1iZiBtYW5pZmVzdGpleGNsdXNpb25zgaJlc3RhcnQYIWZsZW5ndGgZFooAAAI+anVtYgAAACdqdW1kYzJjbAARABCAAACqADibcQNjMnBhLmNsYWltLnYyAAAAAg9jYm9ypWNhbGdmc2hhMjU2aXNpZ25hdHVyZXhNc2VsZiNqdW1iZj0vYzJwYS91cm46YzJwYTo5NjlkMzA1Ni1mZDNkLTQyYjUtYmE3Mi1jODAyZGJhNmU1OGEvYzJwYS5zaWduYXR1cmVqaW5zdGFuY2VJRHgseG1wOmlpZDoxODc2MWE4Ny1kZjUzLTQ4MzMtOWY5Ny02MmU0ZjNiZTJiODhyY3JlYXRlZF9hc3NlcnRpb25zg6JjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggTn1fkJQ8oqyrq2EZGk5Voo74RGfKtKKmyze3gLqsdtiiY3VybHgqc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5hY3Rpb25zLnYyZGhhc2hYIARokkRrseo6UltehwKFD0jl3VxqmeummZss6JZnr7EYomN1cmx4KXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaGFzaC5kYXRhZGhhc2hYIH8NLyBcILtey4ggie3zJIYgKxeSDfZ1WiPlMebUUC0EdGNsYWltX2dlbmVyYXRvcl9pbmZvo2RuYW1lb0FudGhyb3BpYyBGaWxlc2d2ZXJzaW9uZTEuMC4wa3NwZWNWZXJzaW9uZTIuNC4wAAAQOGp1bWIAAAAoanVtZGMyY3MAEQAQgAAAqgA4m3EDYzJwYS5zaWduYXR1cmUAAAAQCGNib3LShFkCEqIBJhghWQIKMIICBjCCAY2gAwIBAgIUQOWgCu7COdC+uIP6BkIFPWdVEwAwCgYIKoZIzj0EAwMwSTEXMBUGA1UEChMOQW50aHJvcGljLCBQQkMxLjAsBgNVBAMTJUFudGhyb3BpYyBDb250ZW50IENyZWRlbnRpYWxzIFJvb3QgQ0EwHhcNMjYwODA3MTg0MzU2WhcNMjgwODA2MTk0MzU2WjBEMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEpMCcGA1UEAxMgQW50aHJvcGljIENsYXVkZSBDb250ZW50IFNpZ25pbmcwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASYegpry1AYBRTVNL1CpTlbROnY3dey+UrsF9C3phYrATN3ZHf93Mo8RQN0KOUuOn19P4oWNFWe5n2/She9N7eTo1gwVjAOBgNVHQ8BAf8EBAMCB4AwFQYDVR0lBA4wDAYKKwYBBAGD6F4CATAMBgNVHRMBAf8EAjAAMB8GA1UdIwQYMBaAFM5R4gSBTmRbI/jjxM+aPpzB11zCMAoGCCqGSM49BAMDA2cAMGQCMDFzHRSeAXrSy1WOzkbhPZ6Km2wGTmZ/2gK18k8BQGXyqz88Rdrz6CTX9flAnYNVxgIwcF9c3fVhqmJKpi+UhasNUMko69cyX6STPfta3Q8EjyzDjzoyrol46FP6VFHhvUcJoWNwYWRZDZ4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD2WEDLde6g5mcPc+Ig3ZkgdxJfEXO2+P9d5Ny1xicsrsrz8JA8BSgvCnfM9+Aef/wW8gL96JLoJ2oDHMAoR6XQ/dGuPn4uvwAAAslJREFUeJzt2z2qE2EYgNFEhQiBLEOwshTcgJ21m7F0L9YuQrC0ElzJFRRsr7mimTwzGWfmnDKEma94eOd/fziednCtR3MvgGUTEImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkTyZewGbcPfp7dkvT199mGUlo9sfjqe517BmD9O5bwUZOYRN6O/1XPKH/5+ApnJhHEtvSECTGJTFohsS0PiuCGK5DQmIREAju3qWLHQICYhEQCQCIhEQiYBIBDSyqx9vLfS5mIBIBDS+K2bJQsfPTkATGRTEcuvZCWg6F2ax6Hp2AprUP+NYej07byTehlda4c8cwkgERCIgEgGRCIhknV+mfvzytW/kzYvnfSOrZwKRCIhEQCQCIhEQiYBI1nkZP8j9y/VRrv83ZesT6Oxmj3s/Q209ICIBkWw9oLOTHudAQzmJFk2y9QlEJCASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASAREcosvU79//naDvfzuZ9/EHMse2eHls6l3sc5Pm1/fPZ57CVvhEEYiIJJbHMKO79/dYC889GP6XZhAJAIiERCJgEgERCIgEgGRCIhkfzie5l4DC2YCkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCS/ABibQWhW+mw2AAAAAElFTkSuQmCC" alt="" width="192" height="192" decoding="async" /></span>
+                <span class="idx-name">HAND PLATFORMER</span>
+                <span class="idx-meta"><span class="idx-cat" data-i18n="t_gamecv">Game / Computer Vision</span><time datetime="2026">2026</time></span>
+                <span class="idx-arw" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+              </button>
+            </li>
+            <li class="idx-row" data-cat="web" data-key="salahstore">
+              <button class="idx-btn" type="button" data-proj="salahstore" aria-haspopup="dialog" aria-controls="pj-salahstore">
+                <span class="idx-no" aria-hidden="true">04</span>
+                <span class="idx-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#e23744" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="6" x2="10" y1="11" y2="11"/><line x1="8" x2="8" y1="9" y2="13"/><line x1="15" x2="15.01" y1="12" y2="12"/><line x1="18" x2="18.01" y1="10" y2="10"/><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z"/></svg></span>
+                <span class="idx-name">SALAH STORE</span>
+                <span class="idx-meta"><span class="idx-cat" data-i18n="t_store">Web / Store</span><time datetime="2026">2026</time></span>
+                <span class="idx-arw" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+              </button>
+            </li>
+            <li class="idx-row" data-cat="web apps" data-key="forge-fitness">
+              <button class="idx-btn" type="button" data-proj="forge-fitness" aria-haspopup="dialog" aria-controls="pj-forge-fitness">
+                <span class="idx-no" aria-hidden="true">05</span>
+                <span class="idx-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#1f56c4"/>
+  <path d="M92 218v76m38-126v176m252-126v76m-38-126v176M130 256h252" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="36"/>
+  <path d="M205 168h102v44H205zm0 132h102v44H205z" fill="#fff"/>
+</svg></span>
+                <span class="idx-name">FORGE FITNESS</span>
+                <span class="idx-meta"><span class="idx-cat" data-i18n="t_fitness">Web / Fitness App</span><time datetime="2026">2026</time></span>
+                <span class="idx-arw" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+              </button>
+            </li>
+            <li class="idx-row" data-cat="web apps" data-key="age-calculator">
+              <button class="idx-btn" type="button" data-proj="age-calculator" aria-haspopup="dialog" aria-controls="pj-age-calculator">
+                <span class="idx-no" aria-hidden="true">06</span>
+                <span class="idx-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Age Calculator">
+  <rect width="32" height="32" rx="7" fill="#c4232b"/>
+  <rect x="6" y="7" width="20" height="19" rx="3.4" fill="#f6f1ee"/>
+  <path d="M6 10.4A3.4 3.4 0 0 1 9.4 7h13.2A3.4 3.4 0 0 1 26 10.4V13H6z" fill="#c4232b"/>
+  <circle cx="16" cy="19.6" r="2.7" fill="#c4232b"/>
+</svg></span>
+                <span class="idx-name">AGE CALCULATOR</span>
+                <span class="idx-meta"><span class="idx-cat" data-i18n="t_tool">Web / Tool</span><time datetime="2026">2026</time></span>
+                <span class="idx-arw" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+              </button>
+            </li>
+            <li class="idx-row" data-cat="web apps" data-key="mi7bara">
+              <button class="idx-btn" type="button" data-proj="mi7bara" aria-haspopup="dialog" aria-controls="pj-mi7bara">
+                <span class="idx-no" aria-hidden="true">07</span>
+                <span class="idx-mark idx-mark--ring" aria-hidden="true"><svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='#0b0e15'/><path d='M16 5.5c3.5 4.1 5.9 7.2 5.9 9.9a5.9 5.9 0 1 1-11.8 0c0-2.7 2.4-5.8 5.9-9.9Z' fill='#f3e7cf'/><rect x='7.5' y='24' width='17' height='2.2' rx='1.1' fill='#b03a2b'/></svg></span>
+                <span class="idx-name" lang="ar">مِحبرة</span>
+                <span class="idx-meta"><span class="idx-cat" data-i18n="t_tool">Web / Tool</span><time datetime="2026">2026</time></span>
+                <span class="idx-arw" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+              </button>
+            </li>
+            <li class="idx-row" data-cat="web apps" data-key="aihub">
+              <button class="idx-btn" type="button" data-proj="aihub" aria-haspopup="dialog" aria-controls="pj-aihub">
+                <span class="idx-no" aria-hidden="true">08</span>
+                <span class="idx-mark" aria-hidden="true"><svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='#08090d'/><path d='M17.5 5 9 18h5l-1.5 9L22 14h-5.5z' fill='#00d4d4'/></svg></span>
+                <span class="idx-name">AI &amp; AGENTS HUB</span>
+                <span class="idx-meta"><span class="idx-cat" data-i18n="t_res">Web / Resources</span><time datetime="2026">2026</time></span>
+                <span class="idx-arw" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+              </button>
+            </li>
+            <li class="idx-row" data-cat="web apps" data-key="designhub">
+              <button class="idx-btn" type="button" data-proj="designhub" aria-haspopup="dialog" aria-controls="pj-designhub">
+                <span class="idx-no" aria-hidden="true">09</span>
+                <span class="idx-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Design Hub">
+  <rect width="32" height="32" rx="7" fill="#c4232b"/>
+  <path d="M8 12.6V9.8a1.8 1.8 0 0 1 1.8-1.8h2.8M19.4 8h2.8A1.8 1.8 0 0 1 24 9.8v2.8M24 19.4v2.8a1.8 1.8 0 0 1-1.8 1.8h-2.8M12.6 24H9.8A1.8 1.8 0 0 1 8 22.2v-2.8" fill="none" stroke="#f6f1ee" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="16" cy="16" r="2.6" fill="#f6f1ee"/>
+</svg></span>
+                <span class="idx-name">DESIGN HUB</span>
+                <span class="idx-meta"><span class="idx-cat" data-i18n="t_res">Web / Resources</span><time datetime="2026">2026</time></span>
+                <span class="idx-arw" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+              </button>
+            </li>
+          </ol>
 
-            <article class="feat-card" data-cat="web apps" role="group" aria-roledescription="slide" aria-label="2 / 6">
-              <div class="feat-media">
-                <img src="assets/images/projects/zenith.webp" alt="Zenith study planner dashboard shown on a laptop and a phone" width="1672" height="941" loading="lazy" decoding="async" />
-                <span class="feat-year"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01M16 18h.01"/></svg><time datetime="2026">2026</time></span>
-                <span class="feat-cat" data-i18n="t_planner">Web / Productivity</span>
-                <div class="feat-cap">
-                  <div>
-                    <small class="feat-kicker" data-i18n="feat_work">FEATURED WORK</small>
-                    <h3>ZENITH</h3>
-                  </div>
-                  <a class="feat-go" href="https://devvoltx.github.io/ZENITH/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-                </div>
-              </div>
-              <div class="feat-body">
-                <small class="feat-tag" data-i18n="t_planner">Web / Productivity</small>
-                <h3 class="feat-title">ZENITH</h3>
-                <p data-i18n="p7_h">A study planner for Egyptian Thanaweya Amma students.</p>
-                <ul class="feat-tags"><li>NEXT.JS</li><li>TYPESCRIPT</li><li>TAILWIND</li><li>PWA</li><li>INDEXEDDB</li></ul>
-                <div class="feat-actions">
-                  <a class="feat-view" href="https://devvoltx.github.io/ZENITH/" target="_blank" rel="noopener noreferrer" aria-label="View project: ZENITH (opens in a new tab)"><span data-i18n="btn_viewproj">View Project</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-                </div>
-              </div>
-            </article>
-
-            <article class="feat-card" data-cat="web apps" role="group" aria-roledescription="slide" aria-label="3 / 6">
-              <div class="feat-media">
-                <img src="assets/images/projects/age-calculator.webp" alt="Age Calculator Arabic web app preview" width="1280" height="720" loading="lazy" decoding="async" />
-                <span class="feat-year"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01M16 18h.01"/></svg><time datetime="2026">2026</time></span>
-                <span class="feat-cat" data-i18n="t_tool">Web / Tool</span>
-                <div class="feat-cap">
-                  <div>
-                    <small class="feat-kicker" data-i18n="feat_work">FEATURED WORK</small>
-                    <h3>AGE CALCULATOR</h3>
-                  </div>
-                  <a class="feat-go" href="https://devvoltx.github.io/Age-Calculator-v1/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-                </div>
-              </div>
-              <div class="feat-body">
-                <small class="feat-tag" data-i18n="t_tool">Web / Tool</small>
-                <h3 class="feat-title">AGE CALCULATOR</h3>
-                <p data-i18n="p5_h">An Arabic age calculator with Gregorian and Hijri dates.</p>
-                <ul class="feat-tags"><li>HTML/CSS</li><li>JAVASCRIPT</li><li>ARABIC UI</li><li>HIJRI CALENDAR</li></ul>
-                <div class="feat-actions">
-                  <a class="feat-view" href="https://devvoltx.github.io/Age-Calculator-v1/" target="_blank" rel="noopener noreferrer" aria-label="View project: AGE CALCULATOR (opens in a new tab)"><span data-i18n="btn_viewproj">View Project</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-                  <a class="feat-fb" href="feedback.html"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.3 1.2 4.4 3.2 5.8L4.5 21l4.3-2.2c1 .2 2 .4 3.2.4 5.5 0 10-3.6 10-8S17.5 3 12 3zm-4 9.2a1.2 1.2 0 1 1 0-2.4 1.2 1.2 0 0 1 0 2.4zm4 0a1.2 1.2 0 1 1 0-2.4 1.2 1.2 0 0 1 0 2.4zm4 0a1.2 1.2 0 1 1 0-2.4 1.2 1.2 0 0 1 0 2.4z"/></svg><span data-i18n="btn_feedback">VIEW FEEDBACK</span></a>
-                </div>
-              </div>
-            </article>
-
-            <article class="feat-card" data-cat="web" role="group" aria-roledescription="slide" aria-label="4 / 6">
-              <div class="feat-media">
-                <img class="fit-contain" src="assets/images/projects/salahstore.webp" alt="SALAH STORE gaming top-up website preview" width="1150" height="310" loading="lazy" decoding="async" />
-                <span class="feat-year"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01M16 18h.01"/></svg><time datetime="2026">2026</time></span>
-                <span class="feat-cat" data-i18n="t_store">Web / Storefront</span>
-                <div class="feat-cap">
-                  <div>
-                    <small class="feat-kicker" data-i18n="feat_work">FEATURED WORK</small>
-                    <h3>SALAH STORE</h3>
-                  </div>
-                  <a class="feat-go" href="https://devvoltx.github.io/TR_SALAH_Gaming_Site_v2/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-                </div>
-              </div>
-              <div class="feat-body">
-                <small class="feat-tag" data-i18n="t_store">Web / Storefront</small>
-                <h3 class="feat-title">SALAH STORE</h3>
-                <p data-i18n="p4_h">A gaming top-up storefront with instant delivery.</p>
-                <ul class="feat-tags"><li>HTML/CSS</li><li>JAVASCRIPT</li><li>ARABIC UI</li><li>GAMING</li></ul>
-                <div class="feat-actions">
-                  <a class="feat-view" href="https://devvoltx.github.io/TR_SALAH_Gaming_Site_v2/" target="_blank" rel="noopener noreferrer" aria-label="View project: SALAH STORE (opens in a new tab)"><span data-i18n="btn_viewproj">View Project</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-                </div>
-              </div>
-            </article>
-
-            <article class="feat-card pj-extra" data-cat="web apps" role="group" aria-roledescription="slide" aria-label="5 / 6">
-              <div class="feat-media">
-                <img src="assets/images/projects/forge-fitness.webp" alt="Forge Fitness workout tracker shown on a laptop and a phone" width="1280" height="720" loading="lazy" decoding="async" />
-                <span class="feat-year"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01M16 18h.01"/></svg><time datetime="2026">2026</time></span>
-                <span class="feat-cat" data-i18n="t_fitness">Web / Fitness App</span>
-                <div class="feat-cap">
-                  <div>
-                    <small class="feat-kicker" data-i18n="feat_work">FEATURED WORK</small>
-                    <h3>FORGE FITNESS</h3>
-                  </div>
-                  <a class="feat-go" href="https://devvoltx.github.io/FORGE-FITNESS/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-                </div>
-              </div>
-              <div class="feat-body">
-                <small class="feat-tag" data-i18n="t_fitness">Web / Fitness App</small>
-                <h3 class="feat-title">FORGE FITNESS</h3>
-                <p data-i18n="p8_h">A workout tracker with splits, an exercise library and an on-device form check.</p>
-                <ul class="feat-tags"><li>JAVASCRIPT</li><li>PWA</li><li>OFFLINE</li><li>MEDIAPIPE</li><li>LOCALSTORAGE</li></ul>
-                <div class="feat-actions">
-                  <a class="feat-view" href="https://devvoltx.github.io/FORGE-FITNESS/" target="_blank" rel="noopener noreferrer" aria-label="View project: FORGE FITNESS (opens in a new tab)"><span data-i18n="btn_viewproj">View Project</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-                </div>
-              </div>
-            </article>
-
-            <article class="feat-card pj-extra" data-cat="web apps" role="group" aria-roledescription="slide" aria-label="6 / 6">
-              <div class="feat-media">
-                <img src="assets/images/projects/volthub.webp" alt="VoltHub Arabic roadmaps homepage with the hero headline and the roadmap and step counts" width="1280" height="720" loading="lazy" decoding="async" />
-                <span class="feat-year"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01M16 18h.01"/></svg><time datetime="2026">2026</time></span>
-                <span class="feat-cat" data-i18n="t_learn">Web / Learning Platform</span>
-                <div class="feat-cap">
-                  <div>
-                    <small class="feat-kicker" data-i18n="feat_work">FEATURED WORK</small>
-                    <h3>VOLTHUB</h3>
-                  </div>
-                  <a class="feat-go" href="https://volt-hub-tau.vercel.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-                </div>
-              </div>
-              <div class="feat-body">
-                <small class="feat-tag" data-i18n="t_learn">Web / Learning Platform</small>
-                <h3 class="feat-title">VOLTHUB</h3>
+          <aside class="idx-panel" aria-hidden="true">
+            <figure class="idx-fig is-on" data-fig="volthub">
+              <div class="idx-shot"><img src="assets/images/projects/volthub.webp" alt="" width="1280" height="800" fetchpriority="high" decoding="async" /></div>
+              <figcaption>
+                <h3>VOLTHUB</h3>
                 <p data-i18n="p11_h">An Arabic-first learning platform: 68 roadmaps, 1,220+ steps, and courses, certificates and tools for every field.</p>
-                <ul class="feat-tags"><li>HTML/CSS</li><li>JAVASCRIPT</li><li>SERVICE WORKER</li><li>PWA</li><li>OFFLINE</li></ul>
-                <div class="feat-actions">
-                  <a class="feat-view" href="https://volt-hub-tau.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="View project: VOLTHUB (opens in a new tab)"><span data-i18n="btn_viewproj">View Project</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-                </div>
-              </div>
-            </article>
-            </div>
-            <div class="feat-nav">
-              <button class="feat-arrow" id="feat-prev" type="button" aria-label="Previous project" aria-controls="feat-track"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m15 18-6-6 6-6"/></svg></button>
-              <div class="feat-dots" id="feat-dots" role="group" aria-label="Choose a project"></div>
-              <button class="feat-arrow" id="feat-next" type="button" aria-label="Next project" aria-controls="feat-track"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg></button>
-            </div>
-          </div>
-          <div class="feat-all">
-            <button class="feat-all-btn" id="more-btn" type="button" aria-expanded="false" aria-controls="more-projects">
-              <span class="t-all" data-i18n="btn_allproj">View All Projects</span><span class="t-less" data-i18n="btn_lessproj" hidden>Show Less</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </button>
-          </div>
-          <div class="more-projects" id="more-projects" hidden>
-          <details class="card project" data-cat="web">
-            <summary>
-              <span class="num">06</span>
-              <h3>CAR-WASH BOOKING</h3>
-              <span class="sum-meta"><span class="pill" data-i18n="t_full">Full-Stack Web</span><time datetime="2024">2024</time></span>
-            </summary>
-            <div class="proj-body">
-              <h4 data-i18n="p3_h">A full-stack reservation system.</h4>
-              <p data-i18n="p3_p">
-                Customers book slots, staff manage schedules. Built with PHP,
-                JavaScript, and MySQL, with a full admin panel.
-              </p>
-              <div class="proj-actions">
-              <a
-                class="btn ghost sm"
-                href="https://github.com/DEVVOLTX"
-                target="_blank"
-                rel="noopener"
-                data-i18n="btn_gh"
-                >⬡ GITHUB PROFILE</a
-              >
-              </div>
-              <dl class="meta">
-                <div>
-                  <dt data-i18n="m_year">YEAR</dt>
-                  <dd>2024</dd>
-                </div>
-                <div>
-                  <dt data-i18n="m_type">TYPE</dt>
-                  <dd data-i18n="t_full">Full-Stack Web</dd>
-                </div>
-              </dl>
-              <ul class="tags">
-                <li>PHP</li>
-                <li>JAVASCRIPT</li>
-                <li>MYSQL</li>
-                <li>HTML/CSS</li>
-              </ul>
-            </div>
-          </details>
-
-          <details class="card project" data-cat="game">
-            <summary>
-              <span class="num">07</span>
-              <h3>HIDE AND SINK</h3>
-              <span class="sum-meta"><span class="pill" data-i18n="t_game">Game Development</span><time datetime="2024">2024</time></span>
-            </summary>
-            <div class="proj-body">
-              <h4 data-i18n="p2_h">
-                A multiplayer game of strategy and deception.
-              </h4>
-              <p data-i18n="p2_p">
-                Players outwit each other using misdirection and timing.
-                Co-developed with a partner for real-time multiplayer. Live on
-                Itch.io.
-              </p>
-              <div class="proj-actions">
-              <a
-                class="btn ghost sm"
-                href="https://github.com/DEVVOLTX"
-                target="_blank"
-                rel="noopener"
-                data-i18n="btn_gh"
-                >⬡ GITHUB PROFILE</a
-              >
-              </div>
-              <dl class="meta">
-                <div>
-                  <dt data-i18n="m_year">YEAR</dt>
-                  <dd>2024</dd>
-                </div>
-                <div>
-                  <dt data-i18n="m_type">TYPE</dt>
-                  <dd data-i18n="t_game">Game Development</dd>
-                </div>
-              </dl>
-              <ul class="tags">
-                <li>MULTIPLAYER</li>
-                <li>CO-DEV</li>
-                <li>GAME DESIGN</li>
-                <li>ITCH.IO</li>
-              </ul>
-            </div>
-          </details>
-
-          <details class="card project" data-cat="game">
-            <summary>
-              <span class="num">08</span>
-              <h3>ANDERMAGIC</h3>
-              <span class="sum-meta"><span class="pill" data-i18n="t_game">Game Development</span><time datetime="2024">2024</time></span>
-            </summary>
-            <div class="proj-body">
-              <h4 data-i18n="p1_h">
-                A challenging 2D platformer built for precision and skill.
-              </h4>
-              <p data-i18n="p1_p">
-                Designed all mechanics, levels, and artwork solo using Godot 4.6
-                and GDScript. Published on GitHub.
-              </p>
-              <div class="proj-actions">
-              <a
-                class="btn ghost sm"
-                href="https://github.com/DEVVOLTX"
-                target="_blank"
-                rel="noopener"
-                data-i18n="btn_gh"
-                >⬡ GITHUB PROFILE</a
-              >
-              </div>
-              <dl class="meta">
-                <div>
-                  <dt data-i18n="m_year">YEAR</dt>
-                  <dd>2024</dd>
-                </div>
-                <div>
-                  <dt data-i18n="m_type">TYPE</dt>
-                  <dd data-i18n="t_game">Game Development</dd>
-                </div>
-              </dl>
-              <ul class="tags">
-                <li>GODOT 4.6</li>
-                <li>GDSCRIPT</li>
-                <li>2D PLATFORMER</li>
-                <li>SOLO DEV</li>
-              </ul>
-            </div>
-          </details>
-
-          <details class="card project" data-cat="web apps">
-            <summary>
-              <span class="num">09</span>
-              <h3>DESIGN HUB</h3>
-              <span class="sum-meta"><span class="pill" data-i18n="t_res">Web / Resources</span><time datetime="2026">2026</time></span>
-            </summary>
-            <div class="proj-body">
-              <h4 data-i18n="p12_h">A curated library of design resources in one place.</h4>
-              <p data-i18n="p12_p">
-                Colors, images, mockups, icons, UI/UX references, videos,
-                design files and inspiration sites, collected in an
-                Arabic-first hub.
-              </p>
-              <div class="proj-actions">
-              <a
-                class="btn ghost sm"
-                href="https://devvoltx.github.io/DESIGN-HUB/"
-                target="_blank"
-                rel="noopener noreferrer"
-                data-i18n="btn_viewproj"
-                >↗ VIEW PROJECT</a
-              >
-              </div>
-              <dl class="meta">
-                <div>
-                  <dt data-i18n="m_year">YEAR</dt>
-                  <dd>2026</dd>
-                </div>
-                <div>
-                  <dt data-i18n="m_type">TYPE</dt>
-                  <dd data-i18n="t_res">Web / Resources</dd>
-                </div>
-              </dl>
-              <ul class="tags">
-                <li>HTML/CSS</li>
-                <li>JAVASCRIPT</li>
-                <li>ARABIC UI</li>
-                <li>RESOURCES</li>
-              </ul>
-            </div>
-          </details>
-
-          <!-- Next card goes here: the sheikhs site («شيوخنا الأحباب») - waiting on its live URL.
-               Copy the DESIGN HUB card above, give it num 10, and add its own data-i18n keys. -->
-          </div>
+                <ul class="idx-tags"><li>HTML/CSS</li><li>JAVASCRIPT</li><li>SERVICE WORKER</li><li>PWA</li><li>OFFLINE</li></ul>
+              </figcaption>
+            </figure>
+            <figure class="idx-fig" data-fig="zenith">
+              <div class="idx-shot"><img src="assets/images/projects/zenith.webp" alt="" width="1280" height="800" loading="lazy" decoding="async" /></div>
+              <figcaption>
+                <h3>ZENITH</h3>
+                <p data-i18n="p7_h">A study planner for Egyptian Thanaweya Amma students.</p>
+                <ul class="idx-tags"><li>NEXT.JS</li><li>TYPESCRIPT</li><li>TAILWIND</li><li>PWA</li><li>INDEXEDDB</li></ul>
+              </figcaption>
+            </figure>
+            <figure class="idx-fig" data-fig="hand-platformer">
+              <div class="idx-shot"><img src="assets/images/projects/hand-platformer.webp" alt="" width="1280" height="800" loading="lazy" decoding="async" /></div>
+              <figcaption>
+                <h3>HAND PLATFORMER</h3>
+                <p data-i18n="p6_h">A platformer you play with your bare hand.</p>
+                <ul class="idx-tags"><li>MEDIAPIPE</li><li>CANVAS</li><li>JAVASCRIPT</li></ul>
+              </figcaption>
+            </figure>
+            <figure class="idx-fig" data-fig="salahstore">
+              <div class="idx-shot"><img src="assets/images/projects/salahstore.webp" alt="" width="1280" height="800" loading="lazy" decoding="async" /></div>
+              <figcaption>
+                <h3>SALAH STORE</h3>
+                <p data-i18n="p4_h">A gaming top-up storefront with instant delivery.</p>
+                <ul class="idx-tags"><li>HTML/CSS</li><li>JAVASCRIPT</li><li>ARABIC UI</li><li>GAMING</li></ul>
+              </figcaption>
+            </figure>
+            <figure class="idx-fig" data-fig="forge-fitness">
+              <div class="idx-shot"><img src="assets/images/projects/forge-fitness.webp" alt="" width="1280" height="800" loading="lazy" decoding="async" /></div>
+              <figcaption>
+                <h3>FORGE FITNESS</h3>
+                <p data-i18n="p8_h">A workout tracker with splits, an exercise library and an on-device form check.</p>
+                <ul class="idx-tags"><li>JAVASCRIPT</li><li>PWA</li><li>OFFLINE</li><li>MEDIAPIPE</li><li>LOCALSTORAGE</li></ul>
+              </figcaption>
+            </figure>
+            <figure class="idx-fig" data-fig="age-calculator">
+              <div class="idx-shot"><img src="assets/images/projects/age-calculator.webp" alt="" width="1280" height="800" loading="lazy" decoding="async" /></div>
+              <figcaption>
+                <h3>AGE CALCULATOR</h3>
+                <p data-i18n="p5_h">An Arabic age calculator with Gregorian and Hijri dates.</p>
+                <ul class="idx-tags"><li>HTML/CSS</li><li>JAVASCRIPT</li><li>ARABIC UI</li><li>HIJRI CALENDAR</li></ul>
+              </figcaption>
+            </figure>
+            <figure class="idx-fig" data-fig="mi7bara">
+              <div class="idx-shot"><img src="assets/images/projects/mi7bara.webp" alt="" width="1280" height="800" loading="lazy" decoding="async" /></div>
+              <figcaption>
+                <h3 lang="ar">مِحبرة</h3>
+                <p data-i18n="p13_h">A full research plan from one line of topic.</p>
+                <ul class="idx-tags"><li>JAVASCRIPT</li><li>GEMINI API</li><li>TAVILY</li><li>OPENALEX</li></ul>
+              </figcaption>
+            </figure>
+            <figure class="idx-fig" data-fig="aihub">
+              <div class="idx-shot"><img src="assets/images/projects/aihub.webp" alt="" width="1280" height="800" loading="lazy" decoding="async" /></div>
+              <figcaption>
+                <h3>AI &amp; AGENTS HUB</h3>
+                <p data-i18n="p14_h">A curated library of AI tools and agents.</p>
+                <ul class="idx-tags"><li>JAVASCRIPT</li><li>HTML/CSS</li><li>LOCALSTORAGE</li><li>ARABIC UI</li></ul>
+              </figcaption>
+            </figure>
+            <figure class="idx-fig" data-fig="designhub">
+              <div class="idx-shot"><img src="assets/images/projects/designhub.webp" alt="" width="1280" height="800" loading="lazy" decoding="async" /></div>
+              <figcaption>
+                <h3>DESIGN HUB</h3>
+                <p data-i18n="p12_h">A curated library of design resources in one place.</p>
+                <ul class="idx-tags"><li>HTML/CSS</li><li>JAVASCRIPT</li><li>ARABIC UI</li><li>RESOURCES</li></ul>
+              </figcaption>
+            </figure>
+          </aside>
         </div>
       </section>
+
+      <dialog class="pj" id="pj-volthub" aria-labelledby="pj-volthub-t">
+        <div class="pj-card">
+          <button class="pj-x" type="button" data-pj-close><span class="pj-sr" data-i18n="btn_close">Close</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+          <div class="pj-shot">
+            <img src="assets/images/projects/volthub.webp" alt="VOLTHUB preview" width="1280" height="800" decoding="async" />
+            <span class="pj-chip"><i aria-hidden="true"></i><span data-i18n="t_learn">Web / Learning Platform</span><time datetime="2026">2026</time></span>
+            <h3 class="pj-title" id="pj-volthub-t">VOLTHUB</h3>
+          </div>
+          <div class="pj-body">
+            <p class="pj-desc" data-i18n="p11_h">An Arabic-first learning platform: 68 roadmaps, 1,220+ steps, and courses, certificates and tools for every field.</p>
+            <ul class="pj-tags">
+              <li>HTML/CSS</li>
+              <li>JAVASCRIPT</li>
+              <li>SERVICE WORKER</li>
+              <li>PWA</li>
+              <li>OFFLINE</li>
+            </ul>
+            <a class="pj-go" href="https://volt-hub-tau.vercel.app/" target="_blank" rel="noopener noreferrer"><span data-i18n="btn_viewproj">View Project</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          </div>
+        </div>
+      </dialog>
+      <dialog class="pj" id="pj-zenith" aria-labelledby="pj-zenith-t">
+        <div class="pj-card">
+          <button class="pj-x" type="button" data-pj-close><span class="pj-sr" data-i18n="btn_close">Close</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+          <div class="pj-shot">
+            <img src="assets/images/projects/zenith.webp" alt="ZENITH preview" width="1280" height="800" decoding="async" />
+            <span class="pj-chip"><i aria-hidden="true"></i><span data-i18n="t_planner">Web / Productivity</span><time datetime="2026">2026</time></span>
+            <h3 class="pj-title" id="pj-zenith-t">ZENITH</h3>
+          </div>
+          <div class="pj-body">
+            <p class="pj-desc" data-i18n="p7_h">A study planner for Egyptian Thanaweya Amma students.</p>
+            <ul class="pj-tags">
+              <li>NEXT.JS</li>
+              <li>TYPESCRIPT</li>
+              <li>TAILWIND</li>
+              <li>PWA</li>
+              <li>INDEXEDDB</li>
+            </ul>
+            <a class="pj-go" href="https://devvoltx.github.io/ZENITH/" target="_blank" rel="noopener noreferrer"><span data-i18n="btn_viewproj">View Project</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          </div>
+        </div>
+      </dialog>
+      <dialog class="pj" id="pj-hand-platformer" aria-labelledby="pj-hand-platformer-t">
+        <div class="pj-card">
+          <button class="pj-x" type="button" data-pj-close><span class="pj-sr" data-i18n="btn_close">Close</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+          <div class="pj-shot">
+            <img src="assets/images/projects/hand-platformer.webp" alt="HAND PLATFORMER preview" width="1280" height="800" decoding="async" />
+            <span class="pj-chip"><i aria-hidden="true"></i><span data-i18n="t_gamecv">Game / Computer Vision</span><time datetime="2026">2026</time></span>
+            <h3 class="pj-title" id="pj-hand-platformer-t">HAND PLATFORMER</h3>
+          </div>
+          <div class="pj-body">
+            <p class="pj-desc" data-i18n="p6_h">A platformer you play with your bare hand.</p>
+            <ul class="pj-tags">
+              <li>MEDIAPIPE</li>
+              <li>CANVAS</li>
+              <li>JAVASCRIPT</li>
+            </ul>
+            <a class="pj-go" href="https://amressam.is-a.dev/play/hand-platformer/" target="_blank" rel="noopener noreferrer"><span data-i18n="btn_viewproj">View Project</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          </div>
+        </div>
+      </dialog>
+      <dialog class="pj" id="pj-salahstore" aria-labelledby="pj-salahstore-t">
+        <div class="pj-card">
+          <button class="pj-x" type="button" data-pj-close><span class="pj-sr" data-i18n="btn_close">Close</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+          <div class="pj-shot">
+            <img src="assets/images/projects/salahstore.webp" alt="SALAH STORE preview" width="1280" height="800" decoding="async" />
+            <span class="pj-chip"><i aria-hidden="true"></i><span data-i18n="t_store">Web / Store</span><time datetime="2026">2026</time></span>
+            <h3 class="pj-title" id="pj-salahstore-t">SALAH STORE</h3>
+          </div>
+          <div class="pj-body">
+            <p class="pj-desc" data-i18n="p4_h">A gaming top-up storefront with instant delivery.</p>
+            <ul class="pj-tags">
+              <li>HTML/CSS</li>
+              <li>JAVASCRIPT</li>
+              <li>ARABIC UI</li>
+              <li>GAMING</li>
+            </ul>
+            <a class="pj-go" href="https://devvoltx.github.io/TR_SALAH_Gaming_Site_v2/" target="_blank" rel="noopener noreferrer"><span data-i18n="btn_viewproj">View Project</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          </div>
+        </div>
+      </dialog>
+      <dialog class="pj" id="pj-forge-fitness" aria-labelledby="pj-forge-fitness-t">
+        <div class="pj-card">
+          <button class="pj-x" type="button" data-pj-close><span class="pj-sr" data-i18n="btn_close">Close</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+          <div class="pj-shot">
+            <img src="assets/images/projects/forge-fitness.webp" alt="FORGE FITNESS preview" width="1280" height="800" decoding="async" />
+            <span class="pj-chip"><i aria-hidden="true"></i><span data-i18n="t_fitness">Web / Fitness App</span><time datetime="2026">2026</time></span>
+            <h3 class="pj-title" id="pj-forge-fitness-t">FORGE FITNESS</h3>
+          </div>
+          <div class="pj-body">
+            <p class="pj-desc" data-i18n="p8_h">A workout tracker with splits, an exercise library and an on-device form check.</p>
+            <ul class="pj-tags">
+              <li>JAVASCRIPT</li>
+              <li>PWA</li>
+              <li>OFFLINE</li>
+              <li>MEDIAPIPE</li>
+              <li>LOCALSTORAGE</li>
+            </ul>
+            <a class="pj-go" href="https://devvoltx.github.io/FORGE-FITNESS/" target="_blank" rel="noopener noreferrer"><span data-i18n="btn_viewproj">View Project</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          </div>
+        </div>
+      </dialog>
+      <dialog class="pj" id="pj-age-calculator" aria-labelledby="pj-age-calculator-t">
+        <div class="pj-card">
+          <button class="pj-x" type="button" data-pj-close><span class="pj-sr" data-i18n="btn_close">Close</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+          <div class="pj-shot">
+            <img src="assets/images/projects/age-calculator.webp" alt="AGE CALCULATOR preview" width="1280" height="800" decoding="async" />
+            <span class="pj-chip"><i aria-hidden="true"></i><span data-i18n="t_tool">Web / Tool</span><time datetime="2026">2026</time></span>
+            <h3 class="pj-title" id="pj-age-calculator-t">AGE CALCULATOR</h3>
+          </div>
+          <div class="pj-body">
+            <p class="pj-desc" data-i18n="p5_h">An Arabic age calculator with Gregorian and Hijri dates.</p>
+            <ul class="pj-tags">
+              <li>HTML/CSS</li>
+              <li>JAVASCRIPT</li>
+              <li>ARABIC UI</li>
+              <li>HIJRI CALENDAR</li>
+            </ul>
+            <a class="pj-go" href="https://devvoltx.github.io/Age-Calculator-v1/" target="_blank" rel="noopener noreferrer"><span data-i18n="btn_viewproj">View Project</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          </div>
+        </div>
+      </dialog>
+      <dialog class="pj" id="pj-mi7bara" aria-labelledby="pj-mi7bara-t">
+        <div class="pj-card">
+          <button class="pj-x" type="button" data-pj-close><span class="pj-sr" data-i18n="btn_close">Close</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+          <div class="pj-shot">
+            <img src="assets/images/projects/mi7bara.webp" alt="مِحبرة preview" width="1280" height="800" decoding="async" />
+            <span class="pj-chip"><i aria-hidden="true"></i><span data-i18n="t_tool">Web / Tool</span><time datetime="2026">2026</time></span>
+            <h3 class="pj-title" lang="ar" id="pj-mi7bara-t">مِحبرة</h3>
+          </div>
+          <div class="pj-body">
+            <p class="pj-desc" data-i18n="p13_h">A full research plan from one line of topic.</p>
+            <ul class="pj-tags">
+              <li>JAVASCRIPT</li>
+              <li>GEMINI API</li>
+              <li>TAVILY</li>
+              <li>OPENALEX</li>
+            </ul>
+            <a class="pj-go" href="https://devvoltx.github.io/Mi7BARA/" target="_blank" rel="noopener noreferrer"><span data-i18n="btn_viewproj">View Project</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          </div>
+        </div>
+      </dialog>
+      <dialog class="pj" id="pj-aihub" aria-labelledby="pj-aihub-t">
+        <div class="pj-card">
+          <button class="pj-x" type="button" data-pj-close><span class="pj-sr" data-i18n="btn_close">Close</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+          <div class="pj-shot">
+            <img src="assets/images/projects/aihub.webp" alt="AI and AGENTS HUB preview" width="1280" height="800" decoding="async" />
+            <span class="pj-chip"><i aria-hidden="true"></i><span data-i18n="t_res">Web / Resources</span><time datetime="2026">2026</time></span>
+            <h3 class="pj-title" id="pj-aihub-t">AI &amp; AGENTS HUB</h3>
+          </div>
+          <div class="pj-body">
+            <p class="pj-desc" data-i18n="p14_h">A curated library of AI tools and agents.</p>
+            <ul class="pj-tags">
+              <li>JAVASCRIPT</li>
+              <li>HTML/CSS</li>
+              <li>LOCALSTORAGE</li>
+              <li>ARABIC UI</li>
+            </ul>
+            <a class="pj-go" href="https://devvoltx.github.io/AI-HUB/" target="_blank" rel="noopener noreferrer"><span data-i18n="btn_viewproj">View Project</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          </div>
+        </div>
+      </dialog>
+      <dialog class="pj" id="pj-designhub" aria-labelledby="pj-designhub-t">
+        <div class="pj-card">
+          <button class="pj-x" type="button" data-pj-close><span class="pj-sr" data-i18n="btn_close">Close</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+          <div class="pj-shot">
+            <img src="assets/images/projects/designhub.webp" alt="DESIGN HUB preview" width="1280" height="800" decoding="async" />
+            <span class="pj-chip"><i aria-hidden="true"></i><span data-i18n="t_res">Web / Resources</span><time datetime="2026">2026</time></span>
+            <h3 class="pj-title" id="pj-designhub-t">DESIGN HUB</h3>
+          </div>
+          <div class="pj-body">
+            <p class="pj-desc" data-i18n="p12_h">A curated library of design resources in one place.</p>
+            <ul class="pj-tags">
+              <li>HTML/CSS</li>
+              <li>JAVASCRIPT</li>
+              <li>ARABIC UI</li>
+              <li>RESOURCES</li>
+            </ul>
+            <a class="pj-go" href="https://devvoltx.github.io/DESIGN-HUB/" target="_blank" rel="noopener noreferrer"><span data-i18n="btn_viewproj">View Project</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          </div>
+        </div>
+      </dialog>
 
       <!-- 03 SKILLS -->
       <section class="wrap skills" id="skills">
@@ -1277,7 +1228,8 @@
               <img class="pc-avatar" src="assets/images/avatar/avatar-240.webp" alt="Amr Essam" width="120" height="120" loading="lazy" decoding="async" />
               <div class="pc-info">
                 <b class="pc-name">Amr Essam</b>
-                <span class="pc-role" data-i18n="pc_role">Full-Stack Developer</span>
+                <span class="pc-role" data-i18n="pc_role">Student &amp; Aspiring Developer</span>
+                <span class="pc-handle" translate="no">@DevVoltX</span>
               </div>
               <button class="pc-toggle" type="button" aria-expanded="false" aria-controls="pc-social" aria-label="Show social links"><i></i><i></i><i></i></button>
             </div>
@@ -1298,6 +1250,41 @@
       &copy; 2026 <span>AMR ESSAM</span> &bull; KAFR EL DAWAR, EGYPT
     </footer>
     <button class="icon-btn" id="top" aria-label="Back to top">↑</button>
+    <!-- incoming-call gag: slides in once per visit, replayable from the small phone button -->
+    <aside class="call" id="call" role="dialog" aria-modal="false" aria-labelledby="call-name" aria-describedby="call-said" hidden>
+      <button class="call-x" type="button" data-call-close aria-label="Close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <div class="call-in">
+        <span class="call-av"><img src="assets/images/avatar/avatar-240.webp" alt="" width="56" height="56" decoding="async" /></span>
+        <div class="call-id">
+          <p class="call-kicker" data-i18n="call_kicker">Incoming call</p>
+          <p class="call-name" id="call-name" data-i18n="call_name">Amr Essam</p>
+          <p class="call-role" data-i18n="call_role">Student &amp; Aspiring Developer</p>
+          <p class="call-handle" translate="no">@DevVoltX</p>
+        </div>
+      </div>
+      <p class="call-said" id="call-said" data-i18n="call_said">Hey. I build websites and apps. Got something in mind?</p>
+      <div class="call-acts">
+        <button class="call-ans" type="button" data-call-answer>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+          <span data-i18n="call_answer">Answer</span>
+        </button>
+        <button class="call-dec" type="button" data-call-decline>
+          <span data-call-label data-i18n="call_decline">Decline</span>
+        </button>
+      </div>
+      <div class="call-after" hidden>
+        <p class="call-reply" data-i18n="call_reply">Great. Tell me what you need and I'll get back to you today.</p>
+        <a class="call-cta" href="#contact" data-call-go>
+          <span data-i18n="call_cta">Let's talk</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+        </a>
+      </div>
+    </aside>
+    <button class="call-replay" type="button" data-call-replay aria-label="Play the call again" title="Play the call again">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+    </button>
 
     <div
       id="cvModal"
@@ -1559,5 +1546,91 @@
     <script src="assets/js/projects.js" defer></script>
     <script src="assets/js/certs.js" defer></script>
     <script src="assets/js/hire.js" defer></script>
-  </body>
+  <script>
+/* Motion pass: hero word drift, section-label sweep, staggered project rows, stat pop.
+   Everything here is additive: without this script the page looks exactly as before. */
+(() => {
+  const root = document.documentElement;
+  if (!("IntersectionObserver" in window)) return;
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  if (root.dataset.fx === "off") return;
+  root.classList.add("mv");
+
+  /* the hero word waits for the intro loader to start fading, so the wipe is seen */
+  const loader = document.getElementById("loader");
+  const arm = () => document.documentElement.classList.add("mv-ready");
+  if (!loader) arm();
+  else {
+    let armed = false;
+    const go = () => { if (armed) return; armed = true; mo.disconnect(); setTimeout(arm, 260); };
+    const mo = new MutationObserver(() => {
+      if (!document.getElementById("loader") || loader.classList.contains("done")) go();
+    });
+    mo.observe(document.body, { childList: true, subtree: true });
+    mo.observe(loader, { attributes: true, attributeFilter: ["class"] });
+    setTimeout(go, 6500);
+  }
+
+  const hero = document.querySelector(".hero");
+  if (hero) {
+    let raf = 0;
+    const drift = () => {
+      raf = 0;
+      const y = Math.min(window.scrollY || 0, window.innerHeight);
+      hero.style.setProperty("--mv-p", (-y * 0.16).toFixed(1) + "px");
+    };
+    addEventListener("scroll", () => { if (!raf) raf = requestAnimationFrame(drift); }, { passive: true });
+    drift();
+  }
+
+  const rows = Array.from(document.querySelectorAll(".idx-row"));
+  rows.forEach((r, i) => r.style.setProperty("--mv-i", Math.min(i, 8)));
+  const list = document.querySelector(".idx-list");
+  if (list && rows.length) {
+    const io = new IntersectionObserver((es) => {
+      es.forEach((e) => {
+        if (!e.isIntersecting) return;
+        io.disconnect();
+        rows.forEach((r) => r.classList.add("mv-in"));
+      });
+    }, { threshold: 0.06 });
+    io.observe(list);
+  }
+
+  const labels = Array.from(document.querySelectorAll(".label"));
+  const labIO = new IntersectionObserver((es) => {
+    es.forEach((e) => {
+      if (!e.isIntersecting) return;
+      const el = e.target;
+      labIO.unobserve(el);
+      el.classList.add("mv-in");
+      const b = el.querySelector("b");
+      if (!b) return;
+      const m = b.textContent.match(/^(\d+)/);
+      if (!m) return;
+      const target = +m[0], tail = b.textContent.slice(m[0].length);
+      if (!target) return;
+      const t0 = performance.now();
+      const step = (now) => {
+        const p = Math.min((now - t0) / 700, 1);
+        b.textContent = String(Math.round(target * p)).padStart(m[0].length, "0") + tail;
+        if (p < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    });
+  }, { threshold: 0.6 });
+  labels.forEach((l) => labIO.observe(l));
+
+  const numIO = new IntersectionObserver((es) => {
+    es.forEach((e) => {
+      if (!e.isIntersecting) return;
+      const el = e.target;
+      numIO.unobserve(el);
+      setTimeout(() => el.classList.add("mv-pop"), 900);
+    });
+  }, { threshold: 0.5 });
+  Array.from(document.querySelectorAll(".stats [data-count]")).forEach((n) => numIO.observe(n));
+})();
+</script>
+</body>
 </html>
